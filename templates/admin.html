@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Indrashil University - Admin Login</title>
+    <link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1 class="uni-heading">Indrashil University</h1>
+        <h2 class="admin-heading">Admin Login</h2>
+        <form action="/ad_entry" method="post">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required placeholder="Enter admin username">
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required placeholder="Enter password">
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
